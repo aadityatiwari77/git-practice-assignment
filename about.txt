@@ -1,0 +1,3 @@
+Name: Aaditya Tiwari
+Favorite Programming Language: JavaScript
+What I learned: How to use Git, commits, and connect GitHub repository.
